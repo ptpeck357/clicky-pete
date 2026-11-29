@@ -228,6 +228,8 @@ export const Home: React.FC = () => {
 					</div>
 				)}
 
+				{/* The empty state waits for the fetch to settle. The prerender never fetches, so without
+				    the photosFetched check this message sits in the static HTML every crawler reads. */}
 				{heroPhotos.length > 0 ? (
 					<motion.div
 						className="absolute inset-0 z-0 -top-[350px] -bottom-[350px]"
@@ -273,7 +275,7 @@ export const Home: React.FC = () => {
 							);
 						})}
 					</motion.div>
-				) : (
+				) : photosFetched ? (
 					<div className="absolute inset-0 bg-gray-900 light:bg-gray-50 flex items-center justify-center">
 						<div className="text-center text-gray-400 light:text-gray-600">
 							<p className="text-lg">No hero photos available</p>
@@ -282,7 +284,7 @@ export const Home: React.FC = () => {
 							</p>
 						</div>
 					</div>
-				)}
+				) : null}
 
 				<motion.div
 					className="relative z-10"
