@@ -482,7 +482,7 @@ export const Gallery: React.FC = () => {
 						{collectionCopy.intro}{' '}
 						<Link
 							to="/contact"
-							className="text-blue-400 light:text-blue-600 underline underline-offset-4 decoration-blue-400/40 light:decoration-blue-600/40 hover:decoration-blue-400 light:hover:decoration-blue-600 transition-colors"
+							className="whitespace-nowrap text-blue-400 light:text-blue-600 underline underline-offset-4 decoration-blue-400/40 light:decoration-blue-600/40 hover:decoration-blue-400 light:hover:decoration-blue-600 transition-colors"
 						>
 							See sessions and pricing
 						</Link>
