@@ -311,7 +311,8 @@ export const Home: React.FC = () => {
 							variants={textVariants}
 							transition={{ duration: 0.8, ease: 'easeOut' }}
 						>
-							Senior, graduation, family &amp; engagement photos in Bozeman,&nbsp;Montana
+							Senior, graduation, family &amp; engagement sessions in Bozeman, plus landscape and night
+							work from across the Mountain&nbsp;West
 						</motion.p>
 					</motion.div>
 				</motion.div>
