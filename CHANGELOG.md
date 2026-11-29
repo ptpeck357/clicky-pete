@@ -6,6 +6,13 @@ entry is a release to the live site. The date is when the `prod` PR merged, in M
 Under each release are the pull requests into `dev` that it shipped, then any commits that went
 onto `dev` directly, without a PR of their own.
 
+## 2026-11-28 — #135
+
+- #136 docs: note the collection copy rule in CLAUDE.md
+- #134 SEO local copy: searchable headings, session collection copy, hero fix
+- #133 docs: changelog for #130
+- #132 chore: stop tracking SEO.md and plan.md
+
 ## 2026-11-05 — #130
 
 - #131 ci: set VITE_CLOUDFRONT_URL and run on PRs into dev
