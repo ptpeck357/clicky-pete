@@ -303,17 +303,15 @@ export const Home: React.FC = () => {
 							variants={textVariants}
 							transition={{ duration: 0.8, ease: 'easeOut' }}
 						>
-							Capturing <span className="block text-blue-400">The Moment</span>
+							Bozeman <span className="block text-blue-400">Photographer</span>
 						</motion.h1>
 
-						{/* The h1 says nothing a search for a photographer would match. This line does,
-						    without taking the hero's voice off it. */}
 						<motion.p
 							className="text-sm sm:text-lg md:text-xl text-gray-200 [text-shadow:0_2px_12px_rgba(0,0,0,0.9)]"
 							variants={textVariants}
 							transition={{ duration: 0.8, ease: 'easeOut' }}
 						>
-							Portrait &amp; landscape photographer in Bozeman,&nbsp;Montana
+							Senior, graduation, family &amp; engagement photos in Bozeman,&nbsp;Montana
 						</motion.p>
 					</motion.div>
 				</motion.div>

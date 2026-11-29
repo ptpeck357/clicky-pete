@@ -287,7 +287,7 @@ export const Contact: React.FC = () => {
 						<div className="absolute bottom-0 left-0 w-8 h-8 sm:w-10 sm:h-10 border-l-2 border-b-2 border-gray-600" />
 						<div className="absolute bottom-0 right-0 w-8 h-8 sm:w-10 sm:h-10 border-r-2 border-b-2 border-gray-600" />
 						<h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight max-w-xs md:max-w-2xl text-center mx-auto">
-							Let's capture <span className="text-blue-400">something</span> neat
+							Book a <span className="text-blue-400">photo session</span> in Bozeman
 						</h1>
 					</div>
 
