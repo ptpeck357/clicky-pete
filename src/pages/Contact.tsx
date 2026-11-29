@@ -327,8 +327,8 @@ export const Contact: React.FC = () => {
 							Sessions &amp; <span className="text-blue-400 light:text-blue-600">Pricing</span>
 						</h2>
 						<p className="text-gray-400 light:text-gray-600 text-base sm:text-lg max-w-2xl mx-auto">
-							Based in Bozeman, Montana, shooting on the MSU campus, at Glen Lake Rotary Park, up Drinking
-							Horse, or wherever suits you. Pick one and tell me what you have in mind.
+							Based in Bozeman, Montana, shooting around town, across southwest Montana, or wherever suits
+							you. Pick one and tell me what you have in mind.
 						</p>
 					</motion.div>
 
