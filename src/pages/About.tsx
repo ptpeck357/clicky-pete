@@ -87,8 +87,8 @@ export const About: React.FC = () => {
 							transition={{ duration: 0.8, ease: 'easeOut' }}
 							style={{ y: textY, opacity: textOpacity }}
 						>
-							<h1 className="text-2xl sm:text-5xl md:text-7xl font-bold text-white leading-tight [text-shadow:0_2px_20px_rgba(0,0,0,0.8),0_4px_40px_rgba(0,0,0,0.5)]">
-								Get to Know <span className="text-blue-400">Me</span>
+							<h1 className="text-2xl sm:text-5xl md:text-7xl font-bold text-white leading-tight [text-shadow:0_1px_3px_rgba(0,0,0,0.9),0_2px_20px_rgba(0,0,0,0.8),0_4px_40px_rgba(0,0,0,0.5)]">
+								Meet <span className="text-blue-200">Peter Peck</span>
 							</h1>
 						</motion.div>
 					</motion.div>
