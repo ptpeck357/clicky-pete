@@ -4,6 +4,7 @@ import { Link, useParams, useNavigate, useSearchParams, useLocation } from 'reac
 import { PhotoGrid, PhotoViewerModal, CollectionsGrid } from '@/components/organisms';
 import { Seo, JsonLd, MotionLink, collectionBreadcrumbSchema } from '@/components/atoms';
 import { collectionPath, SITE_COLLECTIONS } from '@/config/site';
+import { COLLECTION_COPY } from '@/config/collectionCopy';
 import { NotFound } from '@/pages/NotFound';
 import { usePhotos } from '@/hooks/usePhotos';
 import { photoService } from '@/services/photoService';
@@ -405,6 +406,8 @@ export const Gallery: React.FC = () => {
 		);
 	}
 
+	const collectionCopy = urlCollection ? COLLECTION_COPY[urlCollection] : undefined;
+
 	return (
 		<div className="min-h-screen bg-gray-900 light:bg-gray-50">
 			{/* `?view=collections` is a view toggle, not a different page, so both views canonicalise
@@ -414,8 +417,11 @@ export const Gallery: React.FC = () => {
 					{/* coverPhotoUrl is '' until the photos load, and '' is not nullish, so it would
 					    win the share-image fallback rather than defer to it. */}
 					<Seo
-						title={`${urlCollection} Photos | Clicky Pete Photography`}
-						description={`${urlCollection} photography by Peter Peck — a collection of landscape, night and portrait work shot on location.`}
+						title={collectionCopy?.title ?? `${urlCollection} Photos | Clicky Pete Photography`}
+						description={
+							collectionCopy?.description ??
+							`${urlCollection} photography by Peter Peck — a collection of landscape, night and portrait work shot on location.`
+						}
 						path={collectionPath(urlCollection)}
 						image={coverPhotoUrl || undefined}
 					/>
@@ -446,7 +452,7 @@ export const Gallery: React.FC = () => {
 					<div className="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/35 to-gray-900/15 light:from-black/55 light:via-black/20 light:to-transparent" />
 					<div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
 						<h1 className="text-3xl sm:text-5xl font-bold text-white mb-2 drop-shadow-lg">
-							{urlCollection}
+							{collectionCopy?.heading ?? urlCollection}
 						</h1>
 						<p className="text-gray-300 text-sm sm:text-lg drop-shadow">
 							{loading ? 'Loading...' : `${photos.length} photos`}
@@ -470,6 +476,18 @@ export const Gallery: React.FC = () => {
 							← Back to Collections
 						</MotionLink>
 					</div>
+				)}
+				{collectionCopy && (
+					<p className="mb-6 max-w-3xl text-gray-300 light:text-gray-700 text-base sm:text-lg leading-relaxed">
+						{collectionCopy.intro}{' '}
+						<Link
+							to="/contact"
+							className="whitespace-nowrap text-blue-400 light:text-blue-600 underline underline-offset-4 decoration-blue-400/40 light:decoration-blue-600/40 hover:decoration-blue-400 light:hover:decoration-blue-600 transition-colors"
+						>
+							See sessions and pricing
+						</Link>
+						.
+					</p>
 				)}
 				{!urlCollection && (
 					<motion.div className="mb-6 sm:mb-8" variants={headerVariants} initial="hidden" animate="visible">
