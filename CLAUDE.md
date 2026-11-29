@@ -75,6 +75,12 @@ Rules that are easy to break:
 - **Uploading refuses to overwrite.** A filename already in `photos.json` returns 409, and so
   does one whose objects exist in the bucket without an entry — removing an entry leaves its
   files behind, so that state is normal and silently overwriting them would lose a photo.
+- **Graduations and Engagements carry their own copy**, keyed by collection name in
+  `src/config/collectionCopy.ts`: heading, title, description and intro. Renaming either
+  collection in the admin stops both `npm run build` and `npm run dev` until the key is renamed
+  to match — the check is in `vite.config.ts`, so the copy cannot drop off silently. Places in
+  that copy stay broad (a town or a region): a named spot has to match the photos' `location`
+  tags, and an earlier attempt named a spot backed by one photo in 85.
 
 ### Verify before committing a `photos.json` change
 
