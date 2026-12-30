@@ -6122,17 +6122,6 @@
     }
   },
   {
-    "id": "img-9250",
-    "file": "IMG_9250.webp",
-    "tags": {
-      "category": "People",
-      "location": "Four Corners, MT",
-      "collection": "People",
-      "date": "2026-03-14",
-      "aspectRatio": "4:5"
-    }
-  },
-  {
     "id": "img-92312",
     "file": "IMG_92312.webp",
     "tags": {
@@ -6617,6 +6606,160 @@
       "location": "Gardiner, MT",
       "collection": "Montana",
       "date": "2026-08-21",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9931",
+    "file": "IMG_9931.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Peets Hill/Burke Park",
+      "collection": "Montana",
+      "date": "2026-07-19",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9936",
+    "file": "IMG_9936.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Peets Hill/Burke Park",
+      "collection": "Montana",
+      "date": "2026-07-19",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9939",
+    "file": "IMG_9939.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Peets Hill/Burke Park",
+      "collection": "Montana",
+      "date": "2026-07-19",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9938",
+    "file": "IMG_9938.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Peets Hill/Burke Park",
+      "collection": "Montana",
+      "date": "2026-07-19",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9478",
+    "file": "IMG_9478.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Hyalite Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-06-24",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9461",
+    "file": "IMG_9461.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Hyalite Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-06-24",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9443",
+    "file": "IMG_9443.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Hyalite Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-06-24",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9413",
+    "file": "IMG_9413.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Clark Canyon Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-06-19",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9414",
+    "file": "IMG_9414.webp",
+    "tags": {
+      "category": "Landscape",
+      "location": "Clark Canyon Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-06-19",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "img-9250",
+    "file": "IMG_9250.webp",
+    "tags": {
+      "category": "People",
+      "location": "Four Corners, MT",
+      "collection": "People",
+      "date": "2026-03-14",
+      "aspectRatio": "4:5"
+    }
+  },
+  {
+    "id": "dji-0559",
+    "file": "DJI_0559.webp",
+    "tags": {
+      "category": "Aerial",
+      "location": "Hyalite Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-06-24",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "dji-0560",
+    "file": "DJI_0560.webp",
+    "tags": {
+      "category": "Aerial",
+      "location": "Hyalite Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-06-24",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "dji-0534",
+    "file": "DJI_0534.webp",
+    "tags": {
+      "category": "Aerial",
+      "location": "Hyalite Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-03-20",
+      "aspectRatio": "3:2"
+    }
+  },
+  {
+    "id": "dji-0500",
+    "file": "DJI_0500.webp",
+    "tags": {
+      "category": "Aerial",
+      "location": "Hyalite Reservoir, MT",
+      "collection": "Montana",
+      "date": "2026-02-12",
       "aspectRatio": "3:2"
     }
   }
